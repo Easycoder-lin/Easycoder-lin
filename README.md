@@ -70,7 +70,7 @@ I'm always interested in exchanging ideas, learning from other developers, and c
 
 Feel free to reach out if you're interested in any of my projects, technical discussions, research, collaboration, or software engineering opportunities.
 
-- **LinkedIn:** [Connect with me](www.linkedin.com/in/jeff-lin-16798a341)
-- **Email:** [Get in touch](jefflinabc@gmail.com)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/jeff-lin-16798a341)
+- **Email:** [Get in touch](mailto:jefflinabc@gmail.com)
 
 Thanks for stopping by!
